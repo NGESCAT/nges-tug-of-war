@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>南光知識拔河王 V5.8</title><style>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>南光知識拔河王 V5.9</title><style>
 :root{--blue:#1778d2;--red:#e04155;--ink:#182c4b;--gold:#ffc845}*{box-sizing:border-box}body{margin:0;background:#edf5fd;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}button,input,select,textarea{font:inherit}button{touch-action:manipulation;cursor:pointer;border:0;border-radius:12px;padding:12px 16px;background:#234a79;color:white;font-weight:800}button:disabled{opacity:.45;cursor:default}button:active:not(:disabled){transform:scale(.98)}button.alt{background:#e4edf8;color:#28476a}button.blue{background:var(--blue)}button.red{background:var(--red)}button.gold{background:var(--gold);color:#263650}input,select,textarea{background:white;border:1px solid #b8cbe0;border-radius:9px;padding:10px;min-width:0;color:var(--ink)}label{display:grid;gap:5px;font-size:13px;font-weight:700}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,4vw,34px);font-weight:950;letter-spacing:.02em}h2{font-size:20px}small{color:#55718d}header{background:#fff;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #d9e4ef}header small{font-size:11px;letter-spacing:.15em;font-weight:800}main{max-width:1240px;margin:auto;padding:14px}.card{background:#fff;border:1px solid #d8e5f1;border-radius:18px;padding:16px;box-shadow:0 6px 20px #23476d0c}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:15px 0}.mode{min-height:115px;text-align:left;background:#e9f3ff;color:var(--ink);border:2px solid #d7e6f6}.mode.on{border-color:var(--blue);background:#dceeff}.mode b{display:block;font-size:20px}.mode small{display:block;letter-spacing:0;margin-top:6px;font-weight:500}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{min-width:0}.between{justify-content:space-between}.fields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stack{display:grid;gap:12px}.muted{color:#607b96;font-size:13px}.error{color:#bd2640;white-space:pre-wrap}.score{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#152d4e;color:white;border-radius:16px 16px 0 0;padding:10px 20px;gap:20px}.score .b{color:#87cbff}.score .r{color:#ff9ba5;text-align:right}.score strong{font-size:clamp(28px,5vw,55px);font-weight:1000;line-height:1}.clock{text-align:center;font-size:clamp(26px,5vw,50px);font-weight:1000;font-variant-numeric:tabular-nums}.clock.hot{color:#ffcf45}.shield{height:8px;background:#ffffff25;border-radius:8px;overflow:hidden;margin-top:6px}.shield i{display:block;height:100%;background:#6bbdff;transition:width .12s}.r .shield i{background:#ff8292}.arena{position:relative;overflow:hidden;border-radius:0 0 16px 16px;background:#9ddbf4}.arena svg{display:block;width:100%;height:auto;max-height:52vh}.arena #move{transition:transform .17s ease-out}.arena .actor{animation:bob 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 98%}.actor:nth-child(2n){animation-delay:-.7s}@keyframes bob{50%{translate:0 -2px}}.arena.burst{animation:shake .3s ease-in-out}@keyframes shake{25%,75%{transform:translateX(-4px)}50%{transform:translateX(4px)}}#fx{position:absolute;top:9%;left:50%;transform:translateX(-50%) skew(-7deg);padding:10px 26px;background:#142c4fee;color:white;font-weight:1000;font-size:clamp(17px,3.8vw,40px);white-space:nowrap;border-left:7px solid #ffcb44;text-shadow:0 2px #0004;pointer-events:none}#fx:empty{display:none}.track{height:12px;border-radius:10px;background:linear-gradient(90deg,#167de0,#c8deef 50%,#e34c5b);position:relative;margin:12px 0}.track:after{content:'';position:absolute;left:50%;height:100%;border-left:2px solid white}.marker{width:22px;height:22px;position:absolute;top:-5px;border-radius:50%;background:#ffcf45;border:3px solid white;box-shadow:0 2px 6px #345;transform:translateX(-50%);transition:left .17s}.panel{border:2px solid #b7d9ff;border-radius:16px;padding:12px;background:white}.panel.r{border-color:#ffc7cd}.panel h3{font-size:14px;color:var(--blue)}.panel.r h3{color:var(--red)}.question{font-size:clamp(19px,4vw,32px);font-weight:900;min-height:60px;text-align:center;display:grid;place-items:center;overflow-wrap:anywhere;padding:9px 0}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answers button{min-height:54px;background:#eaf4ff;color:#154c88;border:1px solid #c1dbf3;font-size:clamp(16px,3vw,24px);overflow-wrap:anywhere;padding:10px 5px}.r .answers button{background:#fff0f1;color:#a12a3c;border-color:#f4c4cc}.answers button.right{background:#bcefc9;color:#17662b}.answers button.wrong{background:#f8d2d6;color:#9e1d30}.feedback{min-height:24px;text-align:center;font-size:13px;font-weight:800;color:#42668a;margin-top:6px}.qimg{display:block;max-width:100%;max-height:25vh;margin:auto}.roomcode{font-size:clamp(35px,8vw,70px);font-weight:1000;letter-spacing:.15em;color:#174c83}.roster{display:flex;gap:6px;flex-wrap:wrap}.seat{border-radius:20px;background:#eaf4ff;color:#215a90;padding:6px 10px;font-size:13px;font-weight:700}.seat.r{background:#ffecef;color:#a32c40}.seat.off{opacity:.4}.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.award{padding:12px;border-radius:12px;background:#fff6dd;color:#77531b;text-align:center}.award b{display:block;font-size:20px}.student{max-width:740px;margin:auto}.student .question{font-size:clamp(24px,5vw,38px)}.student .answers button{min-height:82px;font-size:clamp(20px,5vw,32px)}.avatar{width:76px;height:76px;object-fit:contain;object-position:top}.qr{width:168px;height:168px;display:block;background:white}.log{font-weight:800;font-size:clamp(13px,2.5vw,20px);padding:10px 14px;background:#172f50;color:white;border-radius:10px;min-height:44px}.compact header{padding:6px 12px}dialog{border:none;border-radius:16px;max-width: min(640px,94vw);width:100%;padding:20px;box-shadow:0 12px 70px #152d4e66}dialog::backdrop{background:#122a4d99}textarea{width:100%;min-height:150px;resize:vertical}a{color:#1666b3;overflow-wrap:anywhere}[hidden]{display:none!important}@media(max-width:700px){main{padding:8px}.modes,.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.mode{min-height:90px}.mode b{font-size:17px}.score{padding:8px 10px;gap:8px}.card{padding:11px}.awards{grid-template-columns:repeat(2,1fr)}.panel{padding:9px}.answers{gap:6px}}@media(max-height:520px) and (orientation:landscape){header{padding:4px 12px}header small{display:none}main{padding:6px}.arena svg{max-height:32vh}.question{min-height:32px;padding:2px}.answers button{min-height:38px;padding:4px}.panel{padding:5px 9px}.student .answers button{min-height:52px}.student .question{min-height:38px}.score strong,.clock{font-size:26px}.track{margin:6px 0}.feedback{min-height:16px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media(max-height:520px) and (orientation:landscape){body.compact header h1{font-size:20px}body.compact header button{padding:6px 9px;font-size:12px}body.compact header{height:38px}.score{padding:5px 10px}.score strong,.clock{font-size:24px}.score small{font-size:10px}.score .shield{height:5px;margin-top:2px}.arena svg{height:26vh;max-height:none}.log{min-height:28px;padding:5px 10px;font-size:13px}.track{height:6px;margin:6px 0}.marker{width:14px;height:14px;top:-4px}.panel h3{font-size:11px}.answers button{min-height:35px;font-size:18px}.question{font-size:23px;min-height:32px}.feedback{font-size:11px;min-height:12px;margin-top:3px}#localQuestions{margin-top:5px!important}#battle>.row{margin:5px 0!important}#battle>.row button{padding:6px 10px;font-size:12px}.student .question{font-size:27px}.student .answers button{min-height:50px}}
 
@@ -54,12 +54,13 @@ button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visi
 .student-extra{justify-self:start}
 .student-card #studentScore{font-size:.875rem}
 @media(max-width:650px){.entry-grid{grid-template-columns:minmax(0,1fr);gap:11px}#menu{max-width:480px;margin-top:6px}.entry-card{gap:9px}.lobby-invite{grid-template-columns:1fr;justify-items:center;text-align:center;gap:10px}.lobby-invite .row{justify-content:center}header h1{font-size:clamp(1.05rem,4.5vw,1.4rem)}header{padding-inline:12px}}
+#docDialog label:has(input[type=radio]){display:block;padding:.3rem 0}#docDialog input[type=url],#docClient,#docPaste{width:100%}#docPreview fieldset{min-width:0;overflow-wrap:anywhere}#docPreview legend{max-width:100%}.design-credit{text-align:center;font-size:.8rem;margin:.7rem 0 0}
 </style></head><body><header><div><h1>南光知識拔河王</h1></div><div class="row"><button id="sound" class="alt">🔊 音效</button><button id="home" class="alt" hidden>回首頁</button></div></header><main>
 <section id="menu" class="stack" aria-label="選擇入口">
   <p class="error entry-error" id="menuError" role="status"></p>
   <div class="entry-grid">
     <section class="card entry-card" id="teacherEntry"><p class="entry-tag">教師</p><h2>開一場比賽</h2>
-      <p class="entry-note" id="matchSummary">全班團體戰 · 數學 · 中年級 · 3 分鐘</p>
+      <p id="bankNotice" class="muted" role="status"></p><p class="entry-note" id="matchSummary">全班團體戰 · 數學 · 中年級 · 3 分鐘</p>
       <button id="start" class="blue entry-button">建立房間</button>
       <details class="fold" id="teacherSettings"><summary>模式與題目設定</summary><div class="fold-content"><div class="modes" id="modes"><button class="mode" data-mode="two"><b>單機雙人</b></button><button class="mode" data-mode="ai"><b>單機人機</b></button><button class="mode" data-mode="duel"><b>雙平板對戰</b></button><button class="mode on" data-mode="class"><b>全班團體戰</b></button></div><div class="fields"><label>題庫<select id="subject"><option value="math">數學</option><option value="science">自然科學</option><option value="custom">自訂／匯入</option></select></label><label>程度<select id="level"><option value="1">低年級</option><option value="2" selected>中年級</option><option value="3">高年級</option></select></label><label>比賽時間<select id="duration"><option value="60">1 分鐘</option><option value="180" selected>3 分鐘</option><option value="300">5 分鐘</option><option value="0">不限時（單機）</option></select></label><label>演出隊員<select id="actorsN"><option>2</option><option>3</option><option selected>5</option><option>6</option></select></label></div>
         <details class="fold nested"><summary>角色、場景與教師工具</summary><div class="fold-content"><div class="char-picker"><div class="char-card b"><img id="bPortrait" alt="藍隊角色"><div><small>藍隊角色</small><select id="blueChar"></select><b id="bCharName"></b></div></div><div class="versus">VS</div><div class="char-card r"><img id="rPortrait" alt="紅隊角色"><div><small>紅隊角色</small><select id="redChar"></select><b id="rCharName"></b></div></div></div><label>場景 <select id="scene"><option value="sunny">晴日操場</option><option value="sunset">夕陽決戰</option></select></label>
@@ -78,7 +79,7 @@ button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visi
       </div></details>
       <button type="button" id="showTeacher" class="text-button" hidden>回到完整首頁</button>
     </section>
-  </div>
+  </div><footer class="design-credit muted">遊戲設計：岱螢老師</footer>
 </section>
 <section id="lobby" class="card stack" hidden>
  <div class="row between"><h2>等待學生加入</h2><span id="lobbyStatus" class="muted"></span></div>
@@ -95,7 +96,24 @@ button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visi
  <p id="studentError" class="error" role="status"></p><p id="studentScore" class="muted"></p>
  <details class="fold compact-fold student-extra"><summary>我的角色與連擊</summary><div class="row fold-content"><img id="avatar" class="avatar" alt="南光學生"><p id="studentCombo">0 COMBO</p></div></details>
 </div></section>
-</main><dialog id="bankDialog"><div class="stack"><h2>題庫管理</h2><p class="muted">每行：題目｜正解｜錯誤選項1｜錯誤選項2｜錯誤選項3。也可匯入部署套件所附試算表 JSON 格式。</p><textarea id="bankText"></textarea><input id="bankFile" type="file" accept=".json,.txt"><p id="bankMsg" class="error"></p><div class="row"><button id="bankSave">儲存文字題</button><button data-close="bankDialog" class="alt">關閉</button></div></div></dialog>
+</main><dialog id="docDialog"><div class="stack">
+<h2>讀取 Word／Google 文件題庫</h2>
+<p class="muted">支援四選一文字題。可辨識 A～D、①～④及「答案：B」，也接受原本用直線分隔的題目。讀取後請核對正解；不會猜答案。</p>
+<label for="docFile">從 Word 選檔（.docx）</label><input id="docFile" type="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+<details class="fold"><summary>貼上文件文字</summary><div class="fold-content"><label for="docPaste">題目與答案</label><textarea id="docPaste" rows="5" placeholder="1. 哪一種動物用鰓呼吸？&#10;A. 麻雀 B. 鯉魚 C. 狗 D. 兔子&#10;答案：B"></textarea><button type="button" class="alt" id="docReadPaste">辨識貼上的題目</button></div></details>
+<details class="fold" id="docsOptions"><summary>連接 Google 文件</summary><div class="fold-content stack">
+<label for="docLink">Google 文件網址</label><input id="docLink" type="url" inputmode="url" placeholder="https://docs.google.com/document/d/…">
+<details class="fold" id="docSetup"><summary>首次連線設定</summary><div class="fold-content"><label for="docClient">OAuth 網頁用戶端 ID</label><input id="docClient" autocomplete="off" placeholder="…apps.googleusercontent.com"><p class="muted">可沿用試算表同步的用戶端 ID，但該專案需啟用 Google Docs API，並允許此網站來源。Google 的唯讀授權涵蓋帳號可讀的文件，遊戲只會抓取你填入的這一份。</p></div></details>
+<div class="row"><button id="docAuth" type="button">授權並讀取</button><button id="docReload" class="alt" type="button">重新讀取</button><button id="docDisconnect" class="alt" type="button">中斷授權</button></div>
+<label><input id="docAuto" type="checkbox"> 建立全班／雙平板房間前，自動檢查這份文件</label>
+<p class="muted">文件有變動會先顯示預覽，不會靜默替換正解。換裝置或授權到期須重新授權。</p>
+</div></details>
+<p id="docStatus" class="muted" role="status"></p>
+<div id="docPreview" class="stack" hidden></div>
+<label id="docPartialRow" hidden><input id="docPartial" type="checkbox"> 跳過未完成的題目，只載入已確認的題目</label>
+<div class="row"><button type="button" id="docApply" hidden>用這批題目取代目前題庫</button><button type="button" id="docUseCached" class="alt" hidden>這場用上次確認的題庫</button><button type="button" class="alt" data-close="docDialog">關閉</button></div>
+</div></dialog>
+<dialog id="bankDialog"><div class="stack"><h2>題庫管理</h2><p class="muted">每行：題目｜正解｜錯誤選項1｜錯誤選項2｜錯誤選項3。也可匯入部署套件所附試算表 JSON 格式。</p><textarea id="bankText"></textarea><input id="bankFile" type="file" accept=".json,.txt"><p id="bankMsg" class="error"></p><div class="row"><button id="bankSave">儲存文字題</button><button class="alt" type="button" id="bankDocs">讀取 Word／Google 文件</button><button data-close="bankDialog" class="alt">關閉</button></div></div></dialog>
 <dialog id="rulesDialog"><div class="stack"><h2>教師競賽設定</h2><div class="fields"><label>基礎拉力<input id="base" type="number" min="1" max="30" value="12"></label><label>護盾增加<input id="gain" type="number" min="0" max="100" value="25"></label><label>每秒衰減<input id="decay" type="number" min="1" max="100" value="10"></label><label>抵擋消耗<input id="cost" type="number" min="1" max="100" value="12"></label></div><label><span><input id="norm" type="checkbox" checked> 依有效隊員數正規化（上限 1.5 倍）</span></label><label><span><input id="comboPower" type="checkbox"> 每三連擊額外 15% 拉力</span></label><label><span><input id="music" type="checkbox" checked> 熱血配樂</span></label><label><span><input id="voice" type="checkbox" checked> 臺灣華語語音提示</span></label><div class="row"><button id="testVoice" class="alt" type="button">試聽裁判口令</button><button id="testCheer" class="alt" type="button">試聽隊友加油</button><span id="voiceSampleStatus" class="muted" role="status"></span></div><p class="muted">語音由 <a href="https://huggingface.co/Luigi/PrimeTTS" target="_blank" rel="noopener noreferrer">PrimeTTS</a> 製作裁判口令；隊友加油聲由 <a href="https://github.com/QwenLM/Qwen3-TTS" target="_blank" rel="noopener noreferrer">Qwen3-TTS VoiceDesign</a> 製作。未使用學生錄音。</p><label><span><input id="motion" type="checkbox" checked> 連續動態演出（舊平板可關閉）</span></label><p class="muted">全班戰採計時制；雙人可拉過終點結束。危機區 70%、最後十秒 1.5 倍，護盾最多抵銷 50%。</p><button data-close="rulesDialog">完成</button></div></dialog>
 <dialog id="networkDialog"><div class="stack"><h2>Firebase 設定</h2><p class="muted">部署版可在 firebase-config.js 中設定。單機檔可暫存在本裝置。切勿貼入服務帳戶金鑰。</p><textarea id="config" placeholder='{"apiKey":"...","authDomain":"...","databaseURL":"...","projectId":"...","appId":"..."}'></textarea><div class="row"><button id="configSave">儲存設定</button><button data-close="networkDialog" class="alt">關閉</button></div><p id="configMsg" class="error"></p><p class="muted">測試環境：同瀏覽器分頁連線（非跨裝置）。</p><button id="tabMode" class="alt">啟用分頁測試</button></div></dialog>
 <dialog id="sheetsDialog"><div class="stack"><h2>教師 Google 試算表同步</h2><p class="muted">教師專用：透過 Google 帳號授權讀取私人題庫，結算時寫入學習紀錄。須先部署 HTTPS 網站並設定 OAuth 網頁用戶端。學生不需要登入 Google。授權 token 只存本次頁面記憶體。</p><label>OAuth 網頁用戶端 ID<input id="sheetClient" placeholder="…apps.googleusercontent.com" autocomplete="off"></label><label>試算表網址或 ID<input id="sheetId" placeholder="https://docs.google.com/spreadsheets/d/…" autocomplete="off"></label><label><span><input id="sheetAuto" type="checkbox"> 正式比賽結算自動同步（不含全班模擬）</span></label><div class="row"><button id="sheetAuth">Google 授權</button><button id="sheetLoad" class="alt">讀取題庫</button><button id="sheetDisconnect" class="alt">中斷授權</button><button data-close="sheetsDialog" class="alt">關閉</button></div><p id="sheetStatus" class="error" role="status"></p><p class="muted">Google Sheets 授權範圍可涵蓋帳號有權存取的試算表；程式只操作上方指定檔案。建議專用教師帳號。不要公開含正解的試算表。</p></div></dialog><script>
@@ -425,7 +443,7 @@ function victoryFx(t){if(t==='draw'){playVoiceCue('draw');return}for(let i=0;i<2
 
 // Controls
 for(let b of $('modes').querySelectorAll('button'))b.onclick=()=>{mode=b.dataset.mode;for(let x of $('modes').querySelectorAll('button'))x.classList.toggle('on',x===b);$('start').textContent=['duel','class'].includes(mode)?'建立房間':'開始比賽'};for(let b of document.querySelectorAll('[data-close]'))b.onclick=()=>$(b.dataset.close).close();$('rulesBtn').onclick=()=>$('rulesDialog').showModal();$('bankBtn').onclick=()=>{$('bankText').value=bank.filter(Array.isArray).map(x=>x.join('｜')).join('\n');$('bankMsg').textContent='目前 '+bank.length+' 題';$('bankDialog').showModal()};$('bankSave').onclick=()=>{let rows=$('bankText').value.trim().split(/\n/).filter(Boolean).map(r=>r.split(/[｜|]/).map(v=>v.trim()));if(!rows.length||rows.some(r=>r.length!==5||r.some(x=>!x)||new Set(r.slice(1)).size!==4)){err('每行須有題目及四個不同選項，正解放第一個。','bankMsg');return}bank=rows;save('nges-v4-bank',bank);$('subject').value='custom';$('bankDialog').close()};$('bankFile').onchange=async()=>{try{let f=$('bankFile').files[0];if(!f)return;let s=await f.text(),rows;if(f.name.toLowerCase().endsWith('.txt')){rows=s.trim().split(/\n/).filter(Boolean).map((line,i)=>{let a=line.split(/[｜|]/).map(x=>x.trim());return {id:'txt'+i,subject:'custom',grade:0,type:'text',prompt:a[0],options:a.slice(1),answerIndex:0,timeLimit:0}})}else rows=JSON.parse(s);if(!Array.isArray(rows)||!rows.length||rows.some(q=>!q.prompt||!Array.isArray(q.options)||q.options.length!==4||new Set(q.options.map(String)).size!==4||!Number.isInteger(q.answerIndex)||q.answerIndex<0||q.answerIndex>3))throw Error('JSON 題庫格式錯誤');bank=rows;save('nges-v4-bank',bank);$('subject').value='custom';$('bankDialog').close()}catch(e){err(e,'bankMsg')}};
-$('networkBtn').onclick=()=>{$('config').value=JSON.stringify(config||window.NGES_FIREBASE_CONFIG||{},null,2);$('networkDialog').showModal()};$('configSave').onclick=()=>{try{let v=JSON.parse($('config').value);if(!v.apiKey||!v.databaseURL||!v.projectId||!v.appId)throw Error('缺少 Firebase Web App 設定欄位');config=v;tabTest=false;save('nges-v4-firebase',v);save('nges-v4-tab',false);$('networkInfo').textContent='Firebase 設定已儲存，建立房間時將測試連線。';$('networkDialog').close()}catch(e){err(e,'configMsg')}};$('tabMode').onclick=()=>{tabTest=true;save('nges-v4-tab',true);$('networkInfo').textContent='分頁測試模式（不能跨裝置）。';$('networkDialog').close()};if(tabTest)$('networkInfo').textContent='分頁測試模式（不能跨裝置）。';$('start').onclick=async()=>{if(busy)return;initAudio();let cfg=settings();try{checkBank(cfg);$('menuError').textContent='';$('start').disabled=true;if(['duel','class'].includes(mode))await createHost(cfg);else startLocal(cfg,mode)}catch(e){clearRuntime();section('menu');err(e)}finally{$('start').disabled=false}};$('demoBtn').onclick=()=>{let cfg={...settings(),mode:'class',timed:true,duration:+$('duration').value||60};try{checkBank(cfg);startLocal(cfg,'demo')}catch(e){err(e)}};$('join').onclick=async()=>{if(busy)return;$('join').disabled=true;try{await joinStudent($('joinCode').value.trim(),$('nickname').value.trim(),$('team').value)}catch(e){clearRuntime();section('menu');err(e)}finally{$('join').disabled=false}};$('reconnect').onclick=async()=>{try{await restoreHost()}catch(e){clearRuntime();section('menu');err(e)}};$('hostStart').onclick=async()=>{if($('hostStart').disabled||busy||!transport)return;const current=transport;startingRoom=current;$('hostStart').disabled=true;$('balanceTeams').disabled=true;try{await hostStart()}finally{if(startingRoom===current)startingRoom=null;if(transport===current&&!engine){rosterList();if(!locked)acceptRequests()}}};$('lock').onclick=async()=>{if(!transport)return;locked=!locked;try{await transport.set(path('meta/locked'),locked);rosterList();if(!locked)acceptRequests()}catch(e){locked=!locked;err(e,'lobbyError')}};
+$('networkBtn').onclick=()=>{$('config').value=JSON.stringify(config||window.NGES_FIREBASE_CONFIG||{},null,2);$('networkDialog').showModal()};$('configSave').onclick=()=>{try{let v=JSON.parse($('config').value);if(!v.apiKey||!v.databaseURL||!v.projectId||!v.appId)throw Error('缺少 Firebase Web App 設定欄位');config=v;tabTest=false;save('nges-v4-firebase',v);save('nges-v4-tab',false);$('networkInfo').textContent='Firebase 設定已儲存，建立房間時將測試連線。';$('networkDialog').close()}catch(e){err(e,'configMsg')}};$('tabMode').onclick=()=>{tabTest=true;save('nges-v4-tab',true);$('networkInfo').textContent='分頁測試模式（不能跨裝置）。';$('networkDialog').close()};if(tabTest)$('networkInfo').textContent='分頁測試模式（不能跨裝置）。';$('start').onclick=async()=>{if(busy)return;initAudio();let cfg=settings();try{checkBank(cfg);$('menuError').textContent='';$('start').disabled=true;if(!await docBeforeStart(cfg))return;if(['duel','class'].includes(mode))await createHost(cfg);else startLocal(cfg,mode)}catch(e){clearRuntime();section('menu');err(e)}finally{$('start').disabled=false}};$('demoBtn').onclick=()=>{let cfg={...settings(),mode:'class',timed:true,duration:+$('duration').value||60};try{checkBank(cfg);startLocal(cfg,'demo')}catch(e){err(e)}};$('join').onclick=async()=>{if(busy)return;$('join').disabled=true;try{await joinStudent($('joinCode').value.trim(),$('nickname').value.trim(),$('team').value)}catch(e){clearRuntime();section('menu');err(e)}finally{$('join').disabled=false}};$('reconnect').onclick=async()=>{try{await restoreHost()}catch(e){clearRuntime();section('menu');err(e)}};$('hostStart').onclick=async()=>{if($('hostStart').disabled||busy||!transport)return;const current=transport;startingRoom=current;$('hostStart').disabled=true;$('balanceTeams').disabled=true;try{await hostStart()}finally{if(startingRoom===current)startingRoom=null;if(transport===current&&!engine){rosterList();if(!locked)acceptRequests()}}};$('lock').onclick=async()=>{if(!transport)return;locked=!locked;try{await transport.set(path('meta/locked'),locked);rosterList();if(!locked)acceptRequests()}catch(e){locked=!locked;err(e,'lobbyError')}};
 $('pause').onclick=()=>{if(!engine)return;if(role==='host'&&!connected)return;if(engine.phase==='playing')engine.pause(now());else if(engine.phase==='paused')engine.resume(now());if(role==='host'){persistHost();publish(true);if(roomMode==='duel')hostDuelDraw()}else if(!demo){localDraw('b');localDraw('r')}renderBattle(engine.view())};$('end').onclick=()=>{if(engine&&engine.phase!=='finished'&&confirm('確定結束本局？')){engine.finish();if(role==='host'){persistHost();publish(true)}renderBattle(engine.view())}};$('full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen?.();else document.documentElement.requestFullscreen?.().catch(()=>{})};$('home').onclick=()=>{if(engine?.phase==='playing'&&!confirm('離開會暫停目前比賽，確定？'))return;if(role==='host'&&engine?.phase==='playing'){engine.pause(now());persistHost();publish(true)}transport?.close();clearRuntime();section('menu')};$('again').onclick=()=>{if(role==='host'){try{localStorage.removeItem(hostKey())}catch{}engine=null;locked=false;transport.update(path(''),{'meta/locked':false,state:{phase:'lobby'},seatData:null,submissions:null}).then(()=>{section('lobby');rosterList();acceptRequests()}).catch(e=>err(e,'lobbyError'))}else{let c={...engine.cfg},k=localKind;startLocal(c,k)}};$('export').onclick=()=>{if(!engine)return;let quote=x=>{let t=String(x);if(/^[=+@-]/.test(t)&&typeof x==='string')t="'"+t;return '"'+t.replace(/"/g,'""')+'"'};let rows=[['暱稱','隊伍','作答','答對','最高連擊','關鍵答對','守護','堅持'],...Object.values(engine.players).map(p=>[p.name,teams[p.team],p.n,p.correct,p.peak,p.critical,p.guard,p.persist])];let csv='\ufeff'+rows.map(r=>r.map(quote).join(',')).join('\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='NGES-'+engine.round+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 function updateMatchSummary(){
  const choice=$('modes').querySelector('.mode.on');
@@ -460,4 +478,231 @@ $('sheetDisconnect').onclick=()=>{let tok=sheetToken;sheetToken=null;sheetExpire
 $('sheetLoad').onclick=async()=>{try{sheetRequire();if(engine&&engine.phase!=='finished')throw Error('比賽中不可更換題庫');if(sheetIdFrom($('sheetId').value)!==sheetSettings.id)throw Error('試算表已變更，請重新授權');$('sheetLoad').disabled=true;let r=await sheetRequest("'題庫'!A:L",{raw:true});bank=parseSheetBank(r.values);save('nges-v4-bank',bank);$('subject').value='custom';sheetStatus('已載入 '+bank.length+' 題，正解只留在教師裝置')}catch(e){sheetStatus(e.message)}finally{$('sheetLoad').disabled=false}};
 async function syncRound(){let status=$('sheetsResultMsg');try{if(role==='student'||demo||!engine||engine.phase!=='finished')throw Error('僅正式已結束的比賽可同步');sheetRequire();let round=engine.round,roundPlayers=Object.values(engine.players).map(p=>({...p})),roundWinner=engine.winner||'draw';if(sheetDone.has(round)||sheetWriting.has(round)){status.textContent='本局已同步或正在同步';return}sheetWriting.add(round);$('sheetsResult').disabled=true;status.textContent='同步中…';try{let rows=(await sheetRequest("'學習紀錄V51'!A:A")).values||[];if(rows.some(r=>r[0]===round)){sheetDone.add(round);status.textContent='本局已存在，避免重複寫入';return}let values=roundPlayers.map(p=>[round,new Date().toISOString(),p.name,teams[p.team],p.n,p.correct,p.peak,p.critical,p.guard,p.persist,roundWinner]);if(!values.length)throw Error('沒有學習紀錄');await sheetRequest("'學習紀錄V51'!A:K",{append:true,values});sheetDone.add(round);status.textContent='已同步 '+values.length+' 筆學習紀錄'}finally{sheetWriting.delete(round)}}catch(e){status.textContent='尚未同步：'+e.message+'；可保留 CSV 備份。'}finally{$('sheetsResult').disabled=false}}
 $('sheetsResult').onclick=syncRound;function onSheetFinish(){$('sheetsResultMsg').textContent='';if(sheetSettings.auto)syncRound()}
+// Local four-option quiz import. Treat every document as text, never HTML.
+function docLines(text){
+ const clean=x=>String(x||'').replace(/\u00a0/g,' ').trim();
+ const alpha=x=>String(x||'').normalize('NFKC').toUpperCase();
+ const idx=x=>{let v=alpha(x).replace(/^[（(\s]+|[）).、\s]+$/g,'');if(/^[A-D]$/.test(v))return v.charCodeAt(0)-65;if(/^[1-4]$/.test(v))return Number(v)-1;return -1};
+ const answer=/^(?:參考答案|標準答案|正確答案|正解|答案|解答)\s*[:：]?\s*(.*)$/;
+ const numbered=/^(?:第\s*)?([0-9０-９]{1,4})\s*(?:題[：:．.、)]?|[.．、)）:：])\s*(.*)$/;
+ const keyPattern=/(?:^|[\s,，;；])([0-9０-９]{1,4})\s*(?:[.．、:：)）]|\s)\s*[（(]?([A-Da-dＡ-Ｄａ-ｄ1-4１-４①-④])[）)]?(?=$|[\s,，;；])/g;
+ const blanks=[];let current=null,answerMode=false,keys=new Map(); const put=(n,x)=>{if(keys.has(n)&&keys.get(n)!==x)keys.set(n,-1);else if(!keys.has(n))keys.set(n,x)};
+ const flush=()=>{if(current?.prompt&&(current.used||current.n!==null))blanks.push(current);current=null};
+ const begin=(prompt,n=null)=>({prompt,n,opts:Array(4).fill(''),used:false,answer:null,extra:false});
+ function readKeys(line){let found=false;for(const m of line.matchAll(keyPattern)){put(Number(alpha(m[1])),idx(m[2]));found=true}return found}
+ for(const original of String(text).slice(0,300001).split(/\r?\n/)){
+  let line=clean(original);if(!line)continue;
+  // Pipe lines have an explicit, documented answer-first convention.
+  const cells=line.split(/[｜|]/).map(clean);
+  if(cells.length===5){
+   flush();answerMode=false;
+   if(/^(?:題目|題幹)$/.test(cells[0])&&/^(?:正解|答案|正確答案)$/.test(cells[1]))continue;
+   const q=begin(cells[0]);q.opts=cells.slice(1);q.answer=cells[1];q.explicit=true;q.used=true;blanks.push(q);continue;
+  }
+  const a=line.match(answer);
+  if(a){let val=clean(a[1]);if(readKeys(val)||!val){flush();answerMode=true}
+   else if(current?.used)current.answer=val;continue}
+  if(answerMode){if(readKeys(line))continue;answerMode=false}
+  const inline=line.match(/\s+(?:參考答案|標準答案|正確答案|正解|答案|解答)\s*[:：]\s*(.+)$/);
+  if(inline)line=line.slice(0,inline.index);
+  const marks=[...line.matchAll(/(?:^|[\s；;])([（(]([A-Da-dＡ-Ｄａ-ｄ1-4１-４])[）)]|([A-Da-dＡ-Ｄａ-ｄ])[.．、:：)）]|([①-④]))\s*/g)];
+  // Word/Docs automatic numbering isn't present in plain text; a stem before the choices also works.
+  const p=clean(marks.length?line.slice(0,marks[0].index):line);
+  const n=p.match(numbered);
+  if(n){flush();current=begin(clean(n[2]),Number(alpha(n[1])))}
+  else if(p){
+   if(current?.used){flush();current=begin(p)}
+   else if(current?.n!==null&&current)current.prompt=clean(current.prompt+' '+p);
+   else current=begin(p);
+  }
+  if(marks.length&&current){
+   if(inline)current.answer=clean(inline[1]);
+   for(let j=0;j<marks.length;j++){const m=marks[j],k=idx(m[2]||m[3]||m[4]),option=clean(line.slice(m.index+m[0].length,marks[j+1]?.index??line.length));if(k<0||current.opts[k])current.extra=true;else current.opts[k]=option;current.used=true;}
+  }
+ }
+ flush();
+ return blanks.map((q,i)=>{
+  const valid=!!q.prompt&&!q.extra&&q.opts.every(Boolean)&&new Set(q.opts).size===4;
+  const local=q.answer===null?-1:idx(q.answer);
+  let exact=q.answer===null?-1:q.opts.indexOf(q.answer);
+  // If e.g. "2" could mean both option 2 and an option containing that number, do not guess.
+  let selected=q.explicit?0:local>=0&&exact>=0&&local!==exact?-1:Math.max(local,exact);
+  const keyed=q.n!==null&&keys.has(q.n)?keys.get(q.n):null;
+  if(keyed!==null)selected=q.answer!==null&&selected!==keyed?-1:keyed;
+  return {prompt:q.prompt,options:q.opts,answerIndex:valid?selected:-1,valid,label:q.n??i+1};
+ });
+}
+const DOC_LIMIT=2*1024*1024;
+async function docxText(file){
+ if(!file||!/\.docx$/i.test(file.name))throw Error('請選擇 .docx；舊版 .doc 可另存成 .docx，或直接貼上文字。');
+ if(file.size>12*1024*1024)throw Error('Word 檔超過 12 MB，請改貼文字或縮小檔案。');
+ const bytes=new Uint8Array(await file.arrayBuffer()),v=new DataView(bytes.buffer);
+ const u=(i)=>v.getUint16(i,true),n=(i)=>v.getUint32(i,true);
+ const invalid=()=>Error('無法讀取這份 Word 檔。請重新另存 .docx，或貼上文字。');
+ let end=-1;for(let i=bytes.length-22;i>=Math.max(0,bytes.length-65557);i--)if(n(i)===0x06054b50&&i+22+u(i+20)===bytes.length){end=i;break}
+ if(end<0||u(end+4)||u(end+6)||u(end+10)>8192)throw invalid();
+ let at=n(end+16);const count=u(end+10),decoder=new TextDecoder();let xml='';
+ for(let i=0;i<count;i++){
+  if(at+46>end||n(at)!==0x02014b50)throw invalid();
+  const flags=u(at+8),method=u(at+10),size=n(at+20),rawSize=n(at+24),names=u(at+28),offset=n(at+42);
+  if(at+46+names>end)throw invalid();
+  const name=decoder.decode(bytes.subarray(at+46,at+46+names));
+  at+=46+names+u(at+30)+u(at+32);
+  if(name!=='word/document.xml')continue;
+  if(flags&1||size>DOC_LIMIT||rawSize>DOC_LIMIT||offset+30>end||n(offset)!==0x04034b50)throw invalid();
+  const start=offset+30+u(offset+26)+u(offset+28);
+  if(start+size>end)throw invalid();
+  let data=bytes.subarray(start,start+size);
+  if(method===8){
+   if(typeof DecompressionStream!=='function')throw Error('這個瀏覽器無法解壓 Word，請改用貼上文字。');
+   const reader=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+   const td=new TextDecoder();let length=0;
+   for(;;){const {value,done}=await reader.read();if(done)break;length+=value.byteLength;if(length>DOC_LIMIT){await reader.cancel();throw invalid()}xml+=td.decode(value,{stream:true})}xml+=td.decode();
+   if(length!==rawSize)throw invalid();
+  }else if(method===0&&size===rawSize)xml=decoder.decode(data);else throw invalid();
+  break;
+ }
+ if(!xml||/<!DOCTYPE/i.test(xml))throw invalid();
+ const dom=new DOMParser().parseFromString(xml,'application/xml');
+ if(dom.getElementsByTagName('parsererror').length)throw invalid();
+ const ns='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+ const lines=[];
+ const walk=(el)=>{if(el.namespaceURI===ns&&el.localName==='p'){
+    let line='';for(const g of el.getElementsByTagName('*')){if(g.namespaceURI!==ns)continue;if(g.localName==='t')line+=g.textContent;else if(g.localName==='tab')line+=' ';else if(g.localName==='br')line+='\n'}lines.push(line);
+   }else for(const ch of el.children)walk(ch)};
+ for(const body of dom.getElementsByTagNameNS(ns,'body'))walk(body);
+ return lines.join('\n');
+}
+function docsPlainSections(d){
+ function walk(content,out){for(const x of content??[]){
+  if(x.paragraph)out.push((x.paragraph.elements??[]).map(e=>e.textRun?.content||'').join('').replace(/\n$/,''));
+  for(const row of x.table?.tableRows??[])for(const c of row.tableCells??[])walk(c.content,out);
+  if(x.tableOfContents)continue;
+ }}
+ const sections=[];
+ function add(t){const out=[];walk(t.documentTab?.body?.content,out);if(out.length)sections.push(out.join('\n'));for(const sub of t.childTabs??[])add(sub)}
+ if(d.tabs?.length){for(const tab of d.tabs)add(tab)}else{const out=[];walk(d.body?.content,out);if(out.length)sections.push(out.join('\n'))}
+ return sections;
+}
+const DOC_SCOPE='https://www.googleapis.com/auth/documents.readonly';
+let docToken='',docExpires=0,docBusy=false,docRows=[],docPending=null,docBypass=false;
+let docPrefs=stored('nges-v59-doc',{})||{};
+const docNote=(t)=>{$('docStatus').textContent=t};
+const docReady=()=>!!docToken&&Date.now()<docExpires;
+function docIdFrom(value){
+ try{const u=new URL(value.trim()),m=u.pathname.match(/^\/document\/d\/([\w-]{10,})(?:\/|$)/);if(u.origin==='https://docs.google.com'&&m)return m[1]}catch{}
+ throw Error('請貼上 Google 文件的完整網址（不是 Google 表單或試算表）。');
+}
+function docSetBusy(next){
+ docBusy=next;for(const id of ['docAuth','docReload','docReadPaste','docFile'])$(id).disabled=next;
+ docRefreshApply(false);
+}
+function docRefreshApply(updateStatus=true){
+ const n=docRows.filter(q=>q.valid&&q.answerIndex>=0&&q.answerIndex<=3).length;
+ const skipped=docRows.length-n;
+ $('docApply').hidden=!docPending;
+ $('docPartialRow').hidden=!docPending||!skipped;
+ $('docApply').disabled=docBusy||!n||!!skipped&&!$('docPartial').checked;
+ if(docPending&&updateStatus)$('docStatus').textContent='辨識 '+docRows.length+' 題，'+n+' 題已選正解'+(skipped?'；'+skipped+' 題須檢查或明確略過。':'。核對正解後再載入。');
+}
+function docClearPreview(){
+ docRows=[];docPending=null;$('docPreview').hidden=true;$('docPreview').replaceChildren();$('docPartial').checked=false;docRefreshApply(false);
+}
+function docShow(){
+ if(role==='student')return;
+ $('docFile').value='';$('docPaste').value='';
+ $('docLink').value=docPrefs.id?'https://docs.google.com/document/d/'+docPrefs.id+'/edit':'';
+ $('docClient').value=docPrefs.client||sheetSettings.client||'';
+ $('docSetup').open=!$('docClient').value;
+ $('docAuto').checked=!!docPrefs.auto;
+ $('docUseCached').hidden=true;
+ docClearPreview();docNote(docReady()?'Google 文件已授權。':'選檔、貼上文字，或連接 Google 文件。');
+ if(!$('docDialog').open)$('docDialog').showModal();
+}
+function docPresent(sections,source=null){
+ const size=sections.reduce((n,s)=>n+s.length,0);
+ if(size>300000)throw Error('文件文字超過上限，請分成較小的題庫。');
+ const rows=sections.flatMap(docLines);
+ if(rows.length>400)throw Error('一次最多讀取 400 題，請將文件拆成較小的題庫。');
+ if(!rows.length)throw Error('找不到四選一題目。可以貼上文字，再加上 A～D 選項或用「題目｜正解｜錯誤選項1｜錯誤選項2｜錯誤選項3」。');
+ docRows=rows;docPending={source};
+ $('docPartial').checked=false;
+ const preview=$('docPreview');preview.replaceChildren();preview.hidden=false;
+ for(const [i,q] of rows.entries()){
+  const block=document.createElement('fieldset'),label=document.createElement('legend');block.className='card stack';label.textContent=(i+1)+'. '+(q.prompt||'沒有題目文字');block.append(label);
+  if(!q.valid){const p=document.createElement('p');p.className='error';p.textContent='選項缺漏、重複或無法辨識。請修正原文件，或略過這一題。';block.append(p)}
+  else{
+   if(q.answerIndex<0){const p=document.createElement('p');p.className='error';p.textContent='沒有可靠的正解，請手動選出正解。';block.append(p)}
+   for(const [k,value] of q.options.entries()){
+    const l=document.createElement('label'),radio=document.createElement('input');radio.type='radio';radio.name='doc-answer-'+i;radio.value=String(k);radio.checked=q.answerIndex===k;radio.addEventListener('change',()=>{q.answerIndex=k;docRefreshApply()});l.append(radio,document.createTextNode(' '+String.fromCharCode(65+k)+'．'+value));block.append(l);
+   }
+  }
+  preview.append(block);
+ }
+ docRefreshApply();
+}
+async function loadDocsFile(id){
+ if(!docReady())throw Error('Google 授權尚未完成或已到期，請點「授權並讀取」。');
+ const response=await fetch('https://docs.googleapis.com/v1/documents/'+encodeURIComponent(id)+'?includeTabsContent=true',{headers:{Authorization:'Bearer '+docToken},signal:AbortSignal.timeout(12000)});
+ if(!response.ok){if(response.status===401){docToken='';docExpires=0}throw Error(response.status===401?'Google 授權已到期，請重新授權。':response.status===403?'無法讀取：請確認文件共用權限及 Google Docs API。':response.status===404?'找不到文件，請檢查文件網址。':'Google 文件目前無法讀取（'+response.status+'）。')}
+ const sections=docsPlainSections(await response.json());
+ if(sections.reduce((n,s)=>n+s.length,0)>300000)throw Error('Google 文件過大，請拆成較小的題庫。');
+ const raw=new TextEncoder().encode(JSON.stringify(sections));
+ const fingerprint=[...new Uint8Array(await crypto.subtle.digest('SHA-256',raw))].map(x=>x.toString(16).padStart(2,'0')).join('');
+ return {sections,source:{id,fingerprint}};
+}
+async function docReload(){
+ if(docBusy)return;
+ docClearPreview();docSetBusy(true);
+ try{const {sections,source}=await loadDocsFile(docIdFrom($('docLink').value));docPresent(sections,source)}
+ catch(e){docNote(e.message)}finally{docSetBusy(false)}
+}
+$('bankDocs').onclick=()=>{$('bankDialog').close();docShow()};
+$('docPartial').onchange=docRefreshApply;
+$('docAuto').onchange=()=>{docPrefs={...docPrefs,auto:$('docAuto').checked};save('nges-v59-doc',docPrefs)};
+$('docReadPaste').onclick=()=>{if(docBusy)return;docClearPreview();try{const s=$('docPaste').value;if(s.length>300000)throw Error('文字過長，請分批讀取。');docPresent([s])}catch(e){docNote(e.message)}};
+$('docFile').onchange=async()=>{const f=$('docFile').files[0];if(!f||docBusy)return;docClearPreview();docSetBusy(true);
+ try{const raw=await docxText(f);docPresent([raw])}catch(e){docNote(e.message)}finally{docSetBusy(false);$('docFile').value=''}};
+$('docAuth').onclick=async()=>{
+ if(docBusy||role==='student')return;docSetBusy(true);
+ try{
+  if(location.protocol!=='https:'&&location.hostname!=='localhost')throw Error('Google 授權需在 HTTPS 正式版開啟；也可直接貼上文件文字。');
+  docIdFrom($('docLink').value);const id=$('docClient').value.trim();
+  if(!/^[\w.-]+\.apps\.googleusercontent\.com$/.test(id))throw Error('請先填入 OAuth 網頁用戶端 ID。');
+  await loadGIS();
+  const end=msg=>{docSetBusy(false);docNote(msg)};
+  google.accounts.oauth2.initTokenClient({client_id:id,scope:DOC_SCOPE,include_granted_scopes:false,
+   callback:r=>{if(r.error||!r.access_token){end('Google 未授權：'+(r.error||'已取消'));return}
+    docToken=r.access_token;docExpires=Date.now()+Math.max(0,Number(r.expires_in)-30)*1000;
+    docPrefs={...docPrefs,client:id};save('nges-v59-doc',docPrefs);docSetBusy(false);docReload();
+   },error_callback:e=>end('無法開啟 Google 授權：'+(e.type||'請稍後再試'))}).requestAccessToken({prompt:'consent'});
+ }catch(e){docSetBusy(false);docNote(e.message)}
+};
+$('docReload').onclick=docReload;
+$('docDisconnect').onclick=()=>{const token=docToken;docToken='';docExpires=0;if(token&&window.google?.accounts?.oauth2)google.accounts.oauth2.revoke(token,()=>{});docNote('已中斷 Google 文件授權。')};
+$('docDialog').addEventListener('close',()=>{$('docPaste').value='';docClearPreview()});
+$('docApply').onclick=()=>{
+ if($('docApply').disabled||!docPending||role==='student')return;
+ const source=docPending.source;
+ const chosen=docRows.filter(q=>q.valid&&q.answerIndex>=0&&q.answerIndex<=3);
+ if(!chosen.length)return;
+ bank=chosen.map((q,i)=>({id:'doc'+(i+1),subject:'custom',grade:0,type:'text',prompt:q.prompt,options:q.options,answerIndex:q.answerIndex,timeLimit:0,...(source?{docSource:source.id}:{})}));
+ save('nges-v4-bank',bank);
+ if(source){docPrefs={...docPrefs,...source,auto:$('docAuto').checked};save('nges-v59-doc',docPrefs)}
+ $('subject').value='custom';$('docDialog').close();updateMatchSummary();
+ $('bankNotice').textContent='已載入 '+bank.length+' 題文件題庫。';
+};
+$('docUseCached').onclick=()=>{docBypass=true;$('docDialog').close();$('start').click()};
+async function docBeforeStart(cfg){
+ if(docBypass){docBypass=false;return true}
+ if(cfg.subject!=='custom'||!['class','duel'].includes(cfg.mode)||!docPrefs.id||!docPrefs.auto||!bank.length||!bank.every(q=>q.docSource===docPrefs.id))return true;
+ try{
+  const {sections,source}=await loadDocsFile(docPrefs.id);
+  if(source.fingerprint===docPrefs.fingerprint)return true;
+  docShow();$('docsOptions').open=true;docPresent(sections,source);
+  docNote('文件內容有變動。請核對新題庫後再開房，或這場沿用上次確認的版本。');
+ }catch(e){docShow();$('docsOptions').open=true;docNote(e.message+' 可先沿用上次已確認的題庫。')}
+ $('docUseCached').hidden=false;return false;
+}
+
 </script></body></html>
